@@ -1,0 +1,17 @@
+# --- Maven ---
+target/
+mvnw
+mvnw.cmd
+.mvn/
+
+# --- IDEs ---
+.idea/
+.vscode/
+*.iml
+.classpath
+.project
+.settings/
+
+# --- Datos y Logs ---
+*.log
+**/*.db  # Opcional: Si quieres subir la DB de prueba (agencia.db), borra esta línea.
